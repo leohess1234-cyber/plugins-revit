@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Compilador C# (Roslyn) para a ferramenta executar_codigo.
+       Usa as DLLs do Roslyn que vêm no próprio .NET SDK instalado (nada é baixado). -->
+  <PropertyGroup>
+    <TargetFramework>$(RevitTfm)</TargetFramework>
+    <AssemblyName>RevitMcp.Scripting</AssemblyName>
+    <RootNamespace>RevitMcp.Scripting</RootNamespace>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PlatformTarget>x64</PlatformTarget>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <RoslynBin Condition="'$(RoslynBin)'==''">$(RoslynTargetsPath)\bincore</RoslynBin>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeAnalysis">
+      <HintPath>$(RoslynBin)\Microsoft.CodeAnalysis.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Microsoft.CodeAnalysis.CSharp">
+      <HintPath>$(RoslynBin)\Microsoft.CodeAnalysis.CSharp.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

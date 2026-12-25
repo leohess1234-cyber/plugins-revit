@@ -1,0 +1,12 @@
+<Project>
+  <!-- Versões do .NET por máquina.
+       RevitTfm  = .NET do Revit desta máquina (add-in e módulo de script).
+       ServerTfm = .NET do servidor MCP (roda no dotnet.exe instalado).
+       Padrão: net10.0 nos dois . Se o Revit roda no .NET 8 (Revit 2025), crie src\local.props com:
+       <Project><PropertyGroup><RevitTfm>net8.0</RevitTfm></PropertyGroup></Project> -->
+  <Import Project="local.props" Condition="Exists('$(MSBuildThisFileDirectory)local.props')" />
+  <PropertyGroup>
+    <RevitTfm Condition="'$(RevitTfm)'==''">net10.0</RevitTfm>
+    <ServerTfm Condition="'$(ServerTfm)'==''">net10.0</ServerTfm>
+  </PropertyGroup>
+</Project>

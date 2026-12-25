@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Manifesto do add-in. Vai em %APPDATA%\Autodesk\Revit\Addins\2025\RevitMcp.addin
+     e a DLL em %APPDATA%\Autodesk\Revit\Addins\2025\RevitMcp\RevitMcp.Addin.dll
+     AddInId e FullClassName são os do add-in instalado. VendorId é livre (código curto). -->
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Revit MCP</Name>
+    <Assembly>RevitMcp\RevitMcp.Addin.dll</Assembly>
+    <AddInId>7c1f3e52-9b0d-4c8a-a6f2-3d5e8b41c9a7</AddInId>
+    <FullClassName>RevitMcp.App</FullClassName>
+    <VendorId>LEOH</VendorId>
+    <VendorDescription>Léo Hess</VendorDescription>
+  </AddIn>
+</RevitAddIns>

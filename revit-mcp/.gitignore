@@ -1,0 +1,10 @@
+# DLLs da Autodesk (não podem ir pro repo) — copiar do Revit instalado
+_ref/
+# Compilados
+/build/
+/server/
+# Config de cada máquina (.NET do Revit)
+src/local.props
+# Backups de edição
+*.bak*
+_backup*/

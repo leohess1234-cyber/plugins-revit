@@ -1,0 +1,27 @@
+# Revit / Dynamo
+*.rvt
+*.rfa
+*.rte
+*.0*.rvt
+*.0*.rfa
+*backup*/
+*.dyn.backup
+*.dyf.backup
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# C# / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

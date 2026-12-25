@@ -1,0 +1,43 @@
+{
+ "nome": "Lote de exemplo (fictício)",
+ "fonte": "Valores inventados para testar o botão. Não é um lote real.",
+ "zona": "Zona central (exemplo)",
+ "uso": "Habitação Coletiva",
+ "area_lote_guia_m2": 1116.0,
+ "testada_m": 30.0,
+ "coef_aproveitamento": {
+  "basico": 5.0,
+  "maximo": 7.0
+ },
+ "taxa_ocupacao": {
+  "embasamento": 1.0,
+  "torre": 0.66
+ },
+ "pav_embasamento": 2,
+ "recuo_frontal_m": 0.0,
+ "afastamento_divisas_m": 2.0,
+ "altura_maxima_m": null,
+ "altura_pavimento_m": {
+  "terreo": 4.5,
+  "embasamento": 3.5,
+  "tipo": 3.0
+ },
+ "coroamento": {
+  "atico": true,
+  "atico_fracao": 0.33333333,
+  "atico_altura_m": 3.0,
+  "tecnico": true,
+  "tecnico_area_m2": 30.0,
+  "tecnico_altura_m": 3.0
+ },
+ "fator_area_computavel": 1.0,
+ "cad": {
+  "camada_lote": "LOTE_PERIMETRO"
+ },
+ "vertices_utm_m": [
+  [0.0, 0.0],
+  [30.0, 0.0],
+  [32.0, 36.0],
+  [0.0, 36.0]
+ ]
+}
